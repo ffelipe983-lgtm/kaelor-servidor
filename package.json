@@ -1,0 +1,1 @@
+{"description":"Kaelor: O Reino dos Cristais — servidor relay multiplayer sincronizado para 4 jogadores","engines":{"node":">=18"},"main":"servidor-kaelor.js","name":"kaelor-servidor","private":true,"scripts":{"start":"node servidor-kaelor.js"},"version":"3.3.0"}

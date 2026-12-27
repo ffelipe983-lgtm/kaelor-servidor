@@ -1,0 +1,13 @@
+# Kaelor — servidor multiplayer no Render (plano grátis)
+# Coloque este arquivo na raiz do repositório do GitHub junto com
+# servidor-kaelor.js e package.json. No Render: New > Blueprint,
+# escolha o repositório e ele cria o serviço sozinho.
+# O endereço final fica tipo https://kaelor-servidor.onrender.com
+# e no jogo você usa: wss://kaelor-servidor.onrender.com
+services:
+  - type: web
+    name: kaelor-servidor
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node servidor-kaelor.js
